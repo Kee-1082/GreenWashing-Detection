@@ -1,0 +1,21 @@
+sentence_id,text,label,source
+1,We are committed to reducing our environmental impact,vague_marketing,company_report
+2,Our company has reduced carbon emissions by 1500 metric tons in 2023,substantive_claim,annual_report
+3,We use sustainable and eco-friendly practices in all operations,vague_marketing,marketing
+4,Total waste diverted from landfills: 2.3 million tons annually,financial_data,sustainability_report
+5,Our green initiatives demonstrate our responsibility to the planet,vague_marketing,press_release
+6,We invested $5.2 million in renewable energy infrastructure,financial_data,investor_relations
+7,We are a leader in environmental stewardship and sustainability,vague_marketing,website
+8,Water consumption reduced from 45 billion gallons to 32 billion gallons (2019-2023),substantive_claim,environmental_report
+9,We champion conscious consumption and responsible business practices,vague_marketing,corporate_messaging
+10,Renewable energy now comprises 40% of our total energy consumption,substantive_claim,annual_sustainability_report
+11,Our eco-conscious approach benefits the environment and society,vague_marketing,branding
+12,We achieved net-zero emissions in our manufacturing facilities through carbon offsets,substantive_claim,carbon_report
+13,We are dedicated to making a positive environmental difference,vague_marketing,mission_statement
+14,Operating expenses for carbon reduction: $8.7 million (2023 budget allocation),financial_data,financial_statement
+15,Sustainable innovation is at the heart of everything we do,vague_marketing,corporate_statement
+16,Plastic packaging reduced by 65% compared to 2015 baseline through material substitution,substantive_claim,packaging_report
+17,We believe in the power of responsible business,vague_marketing,company_values
+18,Greenhouse gas emissions intensity: 0.18 metric tons CO2e per unit produced,financial_data,emissions_report
+19,Protecting our precious planet through green business solutions,vague_marketing,advertisement
+20,Solar installation at 12 manufacturing sites generated 85 GWh of electricity in 2023,substantive_claim,operational_report
